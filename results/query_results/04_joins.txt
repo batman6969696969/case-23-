@@ -1,0 +1,87 @@
+   product    | category | sale_price 
+--------------+----------+------------
+ Oak Chair    | Chairs   |      45.00
+ Wardrobe     | Storage  |     380.00
+ Dining Table | Tables   |     220.00
+(3 rows)
+
+   product    |   material    | quantity_per_unit | unit 
+--------------+---------------+-------------------+------
+ Dining Table | Metal bracket |            4.0000 | pcs
+ Dining Table | Oak board     |            2.5000 | m2
+ Dining Table | Screws        |           24.0000 | pcs
+ Dining Table | Varnish       |            0.5000 | l
+ Oak Chair    | Fabric        |            0.5000 | m
+ Oak Chair    | Oak board     |            0.8000 | m2
+ Oak Chair    | Screws        |           16.0000 | pcs
+ Oak Chair    | Varnish       |            0.2000 | l
+ Wardrobe     | Metal bracket |           10.0000 | pcs
+ Wardrobe     | Oak board     |            6.0000 | m2
+ Wardrobe     | Screws        |           60.0000 | pcs
+ Wardrobe     | Varnish       |            1.2000 | l
+(12 rows)
+
+ order_id |   product    |       line        |    supervisor     | planned_qty |  status   
+----------+--------------+-------------------+-------------------+-------------+-----------
+        1 | Oak Chair    | Line A (chairs)   | Aigerim Seitova   |         100 | completed
+        2 | Dining Table | Line B (tables)   | Daniyar Kenzhebay |          40 | completed
+        3 | Wardrobe     | Line C (cabinets) | Aliya Tursyn      |          30 | completed
+        4 | Oak Chair    | Line A (chairs)   | Aigerim Seitova   |         200 | planned
+(4 rows)
+
+ order_id |  status   | good_qty | defect_qty 
+----------+-----------+----------+------------
+        1 | completed |       94 |          6
+        2 | completed |       38 |          2
+        3 | completed |       27 |          3
+        4 | planned   |          |           
+(4 rows)
+
+ name 
+------
+(0 rows)
+
+   material    |   supplier   |      phone       
+---------------+--------------+------------------
+ Varnish       | ChemCoat     | +7 727 100 00 03
+ Metal bracket | HardwarePlus | +7 727 100 00 02
+ Screws        | HardwarePlus | +7 727 100 00 02
+ Fabric        | TimberCo     | +7 727 100 00 01
+ Oak board     | TimberCo     | +7 727 100 00 01
+(5 rows)
+
+ defect_id |   product    |   defect_type   | quantity |   inspector   |  checked   
+-----------+--------------+-----------------+----------+---------------+------------
+         1 | Oak Chair    | Scratch         |        4 | Marat Bekov   | 2026-11-22
+         2 | Oak Chair    | Loose joint     |        2 | Marat Bekov   | 2026-11-22
+         3 | Dining Table | Wrong dimension |        2 | Sergey Petrov | 2026-11-22
+         4 | Wardrobe     | Paint flaw      |        3 | Marat Bekov   | 2026-11-22
+(4 rows)
+
+ order_id | good_qty | defect_qty 
+----------+----------+------------
+        1 |       94 |          6
+(1 row)
+
+   name    
+-----------
+ Oak board
+ Varnish
+(2 rows)
+
+ order_id |   material    | amount  | share_pct 
+----------+---------------+---------+-----------
+        1 | Oak board     | 1000.00 |      66.0
+        1 | Fabric        |  275.00 |      18.2
+        1 | Varnish       |  160.00 |      10.6
+        1 | Screws        |   80.00 |       5.3
+        2 | Oak board     | 1250.00 |      78.8
+        2 | Varnish       |  160.00 |      10.1
+        2 | Metal bracket |  128.00 |       8.1
+        2 | Screws        |   48.00 |       3.0
+        3 | Oak board     | 2250.00 |      78.5
+        3 | Varnish       |  288.00 |      10.0
+        3 | Metal bracket |  240.00 |       8.4
+        3 | Screws        |   90.00 |       3.1
+(12 rows)
+

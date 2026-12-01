@@ -1,0 +1,69 @@
+ product_id |  sku   |     name     | category_id | unit | sale_price | labor_cost_per_unit 
+------------+--------+--------------+-------------+------+------------+---------------------
+          1 | CH-001 | Oak Chair    |           1 | pcs  |      45.00 |                6.00
+          2 | TB-001 | Dining Table |           2 | pcs  |     220.00 |               25.00
+          3 | WD-001 | Wardrobe     |           3 | pcs  |     380.00 |               40.00
+(3 rows)
+
+   product    |  sku   | price  
+--------------+--------+--------
+ Wardrobe     | WD-001 | 380.00
+ Dining Table | TB-001 | 220.00
+ Oak Chair    | CH-001 |  45.00
+(3 rows)
+
+     name     | sale_price 
+--------------+------------
+ Wardrobe     |     380.00
+ Dining Table |     220.00
+(2 rows)
+
+    position     
+-----------------
+ Line supervisor
+ QC inspector
+(2 rows)
+
+   material    | unit | unit_cost 
+---------------+------+-----------
+ Fabric        | m    |    5.5000
+ Metal bracket | pcs  |    0.8000
+ Oak board     | m2   |   12.5000
+ Screws        | pcs  |    0.0500
+ Varnish       | l    |    8.0000
+(5 rows)
+
+ warehouse_id |       name        |    location     
+--------------+-------------------+-----------------
+            1 | Main warehouse    | Almaty, Plant 1
+            2 | Reserve warehouse | Almaty, Plant 2
+(2 rows)
+
+     name     | sale_price | labor_cost_per_unit | price_after_labor 
+--------------+------------+---------------------+-------------------
+ Dining Table |     220.00 |               25.00 |            195.00
+ Oak Chair    |      45.00 |                6.00 |             39.00
+ Wardrobe     |     380.00 |               40.00 |            340.00
+(3 rows)
+
+      table_name      | rows_count 
+----------------------+------------
+ bills_of_materials   |         12
+ defects              |          4
+ employees            |          5
+ inventory            |          9
+ material_usage       |         12
+ materials            |          5
+ product_categories   |          3
+ production_lines     |          3
+ production_orders    |          4
+ production_results   |          3
+ products             |          3
+ purchase_order_items |          2
+ purchase_orders      |          2
+ quality_checks       |          3
+ stock_movements      |         12
+ suppliers            |          3
+ warehouses           |          2
+(17 rows)
+

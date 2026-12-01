@@ -1,0 +1,39 @@
+digraph ER {
+  graph [rankdir=LR, fontname="Helvetica", nodesep=0.35, ranksep=0.9, pad=0.3, bgcolor="white"];
+  node  [shape=box, style="rounded,filled", fillcolor="#EAF1FB", color="#2F5597", fontname="Helvetica", fontsize=11];
+  edge  [color="#7F8FA6", arrowsize=0.7, fontname="Helvetica", fontsize=9];
+
+  node [fillcolor="#FFF2CC", color="#BF9000"];
+  product_categories; products; materials; suppliers; bills_of_materials;
+  node [fillcolor="#E2F0D9", color="#548235"];
+  production_lines; employees; production_orders; material_usage; production_results;
+  node [fillcolor="#FCE4D6", color="#C55A11"];
+  quality_checks; defects;
+  node [fillcolor="#EAF1FB", color="#2F5597"];
+  warehouses; inventory; stock_movements; purchase_orders; purchase_order_items;
+
+  product_categories -> products;
+  suppliers -> materials;
+  products -> bills_of_materials;
+  materials -> bills_of_materials;
+  products -> production_orders;
+  production_lines -> production_orders;
+  production_lines -> employees;
+  employees -> production_orders [label="supervisor"];
+  production_orders -> material_usage;
+  materials -> material_usage;
+  warehouses -> material_usage;
+  production_orders -> production_results;
+  production_orders -> quality_checks;
+  employees -> quality_checks [label="inspector"];
+  quality_checks -> defects;
+  production_orders -> defects;
+  warehouses -> inventory;
+  materials -> inventory;
+  warehouses -> stock_movements;
+  materials -> stock_movements;
+  suppliers -> purchase_orders;
+  warehouses -> purchase_orders;
+  purchase_orders -> purchase_order_items;
+  materials -> purchase_order_items;
+}

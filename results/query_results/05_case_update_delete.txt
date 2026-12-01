@@ -1,0 +1,52 @@
+     name     | sale_price | price_tier 
+--------------+------------+------------
+ Oak Chair    |      45.00 | Budget
+ Dining Table |     220.00 | Standard
+ Wardrobe     |     380.00 | Premium
+(3 rows)
+
+ order_id | good_qty | defect_qty | defect_pct |  quality_grade  
+----------+----------+------------+------------+-----------------
+        1 |       94 |          6 |       6.00 | Acceptable
+        2 |       38 |          2 |       5.00 | Acceptable
+        3 |       27 |          3 |      10.00 | Needs attention
+(3 rows)
+
+     name      | quantity | reorder_level | stock_status 
+---------------+----------+---------------+--------------
+ Fabric        |   70.000 |        50.000 | OK
+ Metal bracket |  340.000 |       300.000 | OK
+ Oak board     |   40.000 |       100.000 | REORDER
+ Screws        | 1640.000 |      2000.000 | REORDER
+ Varnish       |    4.000 |        30.000 | REORDER
+(5 rows)
+
+  name   | unit_cost 
+---------+-----------
+ Varnish |    8.8000
+(1 row)
+
+ order_id | unit_cost_at_use 
+----------+------------------
+        1 |           8.0000
+        2 |           8.0000
+        3 |           8.0000
+(3 rows)
+
+ fn_set_bom 
+------------
+ 
+(1 row)
+
+ quantity_per_unit 
+-------------------
+           18.0000
+(1 row)
+
+ order_id |  status   
+----------+-----------
+        1 | completed
+        2 | completed
+        3 | completed
+(3 rows)
+
